@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import PostCard from '../components/PostCard';
-import { posts, categories, allTags } from '../data/posts';
+import PostCard from '../components/PostCard.jsx';
+import { posts, categories, allTags } from '../data/posts.js';
 
 export default function Posts() {
   const [searchParams, setSearchParams] = useSearchParams();

@@ -1,6 +1,6 @@
 import { useParams, Link, Navigate } from 'react-router-dom';
-import { getPostBySlug, getRelatedPosts } from '../data/posts';
-import PostCard from '../components/PostCard';
+import { getPostBySlug, getRelatedPosts } from '../data/posts.js';
+import PostCard from '../components/PostCard.jsx';
 
 export default function PostDetail() {
   const { slug } = useParams();

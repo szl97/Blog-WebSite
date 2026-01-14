@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
-import Hero from '../components/Hero';
-import PostCard from '../components/PostCard';
-import { posts, categories } from '../data/posts';
+import Hero from '../components/Hero.jsx';
+import PostCard from '../components/PostCard.jsx';
+import { posts, categories } from '../data/posts.js';
 
 export default function Home() {
   const featuredPost = posts[0];
